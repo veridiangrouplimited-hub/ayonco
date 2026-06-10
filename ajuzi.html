@@ -5,9 +5,21 @@
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <meta name="description" content="Ajuzi Property Consult — Sister company of Ayo Ogundairo & Co. International real estate investment in the UK, Canada, South Africa and USA for Nigerian and African investors."/>
   <title>Ajuzi Property Consult | Ayo Ogundairo &amp; Co.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <meta name="theme-color" content="#1C3829"/>
+  <!-- PLACEHOLDER: confirm the live domain below (used for canonical/social URLs) -->
+  <link rel="canonical" href="https://www.ayoogundairoandco.com/ajuzi.html"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Ayo Ogundairo &amp; Co."/>
+  <meta property="og:title" content="Ajuzi Property Consult | Ayo Ogundairo &amp; Co."/>
+  <meta property="og:description" content="Ajuzi Property Consult — Sister company of Ayo Ogundairo &amp; Co. International real estate investment in the UK, Canada, South Africa and USA for Nigerian and African investors."/>
+  <meta property="og:url" content="https://www.ayoogundairoandco.com/ajuzi.html"/>
+  <meta property="og:image" content="https://www.ayoogundairoandco.com/og-image.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Ajuzi Property Consult | Ayo Ogundairo &amp; Co."/>
+  <meta name="twitter:description" content="Ajuzi Property Consult — Sister company of Ayo Ogundairo &amp; Co. International real estate investment in the UK, Canada, South Africa and USA for Nigerian and African investors."/>
+  <meta name="twitter:image" content="https://www.ayoogundairoandco.com/og-image.jpg"/>
   <link rel="stylesheet" href="style.css"/>
   <style>
   .ajuzi-body { padding: 90px 0 120px; }
@@ -90,7 +102,7 @@
     font-style: italic;
   }
   .step h3 { color: var(--white); font-size: 1rem; margin-bottom: 10px; }
-  .step p { font-size: 0.85rem; color: rgba(255,255,255,0.5); line-height: 1.75; }
+  .step p { font-size: 0.85rem; color: rgba(255,255,255,0.66); line-height: 1.75; }
   .step-line {
     position: absolute; top: 24px; left: 100%; width: 100%;
     height: 1px; background: rgba(255,255,255,0.1);
@@ -110,12 +122,13 @@
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAVBAR -->
 <nav id="navbar">
   <div class="nav-wrap">
     <a href="index.html" class="nav-logo">
-      <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="nav-logo-img"/>
+      <img src="ao-logo-transparent.png" width="100" height="80" alt="Ayo Ogundairo & Co." class="nav-logo-img"/>
       <div class="nav-logo-text">
         <div class="firm">Ayo Ogundairo &amp; Co.</div>
         <div class="sub">Estate Surveyors &amp; Valuers</div>
@@ -125,29 +138,60 @@
       <a href="index.html"   class="nav-link" data-page="index.html">Home</a>
       <a href="about.html"   class="nav-link" data-page="about.html">About</a>
       <div class="nav-dropdown">
-        <a href="services.html" class="nav-link" data-page="services.html">Services ▾</a>
+        <a href="services.html" class="nav-link nav-link--drop" data-page="services.html">Services
+          <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
         <div class="nav-dropdown-menu"><div class="nav-dropdown-menu-panel">
           <a href="service-valuation.html">Property &amp; Asset Valuation</a>
           <a href="service-consultancy.html">Real Estate Consultancy</a>
           <a href="service-management.html">Property Management</a>
           <a href="service-facility.html">Facility Management</a>
           <a href="service-project.html">Project Management</a>
-          <a href="service-feasibility.html">Feasibility Studies</a>
+          <a href="service-feasibility.html">Feasibility &amp; Viability Studies</a>
           <a href="service-agency.html">Real Estate Agency</a>
         </div></div>
       </div>
-      <a href="ajuzi.html"   class="nav-link active" data-page="ajuzi.html">Ajuzi Consult</a>
-      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      <a href="listings.html" class="nav-link" data-page="listings.html">Properties</a>
+      <a href="ajuzi.html"    class="nav-link" data-page="ajuzi.html">Ajuzi Consult</a>
+      <a href="insights.html" class="nav-link" data-page="insights.html">Insights</a>
+      <a href="contact.html"  class="nav-link" data-page="contact.html">Contact</a>
     </div>
     <a href="contact.html" class="nav-cta">Enquire Now</a>
-    <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="ham" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div class="mob-menu" id="mobMenu">
-  <a href="index.html">Home</a><a href="about.html">About</a>
-  <a href="services.html">Services</a><a href="ajuzi.html">Ajuzi Consult</a>
-  <a href="contact.html">Contact</a>
+  <nav class="mob-nav" aria-label="Mobile navigation">
+    <a href="index.html"    class="mob-link" data-page="index.html">Home</a>
+    <a href="about.html"    class="mob-link" data-page="about.html">About</a>
+    <button class="mob-link mob-svc-toggle" id="mobSvcToggle" aria-expanded="false" aria-controls="mobSvcList">
+      Services
+      <svg class="mob-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="mob-svc-list" id="mobSvcList">
+      <a href="services.html">All Services — Overview</a>
+      <a href="service-valuation.html">Property &amp; Asset Valuation</a>
+      <a href="service-consultancy.html">Real Estate Consultancy</a>
+      <a href="service-management.html">Property Management</a>
+      <a href="service-facility.html">Facility Management</a>
+      <a href="service-project.html">Project Management</a>
+      <a href="service-feasibility.html">Feasibility &amp; Viability Studies</a>
+      <a href="service-agency.html">Real Estate Agency</a>
+    </div>
+    <a href="listings.html" class="mob-link" data-page="listings.html">Properties</a>
+    <a href="ajuzi.html"    class="mob-link" data-page="ajuzi.html">Ajuzi Consult</a>
+    <a href="insights.html" class="mob-link" data-page="insights.html">Insights</a>
+    <a href="contact.html"  class="mob-link" data-page="contact.html">Contact</a>
+  </nav>
+  <div class="mob-foot">
+    <a href="contact.html" class="mob-menu-cta">Enquire Now</a>
+    <div class="mob-contact">
+      <a href="tel:+2348032387676">+234 803 238 7676</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://wa.me/2348032387676" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
 </div>
+<div id="main" tabindex="-1"></div>
 
 <!-- BANNER -->
 <div class="page-banner">
@@ -187,7 +231,7 @@
         <div class="note">Ajuzi Property Consult is well positioned to professionally and intensively provide the required market study and due diligence on proposed projects to end users — ensuring informed, risk-managed investment decisions.</div>
         <a href="contact.html" class="btn btn--terra" style="margin-top:32px">
           Start a Conversation
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
       <div class="aj-panel rv rv-d2">
@@ -237,7 +281,7 @@
     </div>
 
     <!-- How It Works -->
-    <div class="how-section rv">
+    <div class="how-section grain rv">
       <div class="eyebrow eyebrow--light">Our Process</div>
       <h2>How We Work With You</h2>
       <div class="steps-grid">
@@ -267,14 +311,83 @@
       </div>
     </div>
 
-    <!-- CTA -->
-    <div class="rv" style="text-align:center;padding:20px 0">
-      <h2 style="color:var(--forest);margin-bottom:14px">Ready to Explore International Investment?</h2>
-      <p style="color:var(--ink-muted);max-width:480px;margin:0 auto 36px">Send us a brief outline of your investment goals and we will schedule a no-obligation consultation.</p>
-      <a href="contact.html" class="btn btn--forest">
-        Make an Enquiry
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
+    <!-- DEDICATED AJUZI ENQUIRY FORM -->
+    <div class="aj-form-wrap rv" id="ajuzi-enquiry">
+      <div style="text-align:center;margin-bottom:40px">
+        <div class="eyebrow" style="justify-content:center;margin-bottom:16px">International Investment Enquiry</div>
+        <h2 style="color:var(--forest);margin-bottom:14px">Ready to Explore International Investment?</h2>
+        <p style="color:var(--ink-muted);max-width:520px;margin:0 auto">Tell us your goals and we will schedule a no-obligation consultation. The detail below helps us prepare market data for your target country before we speak.</p>
+      </div>
+      <form data-enquiry data-subject="Ajuzi International investment enquiry" novalidate
+            style="max-width:720px;margin:0 auto;background:var(--ivory);border:1.5px solid var(--bone-deep);border-radius:6px;padding:48px 44px">
+        <div class="f-row">
+          <div class="f-group">
+            <label for="aj-fn">First Name *</label>
+            <input type="text" id="aj-fn" name="first_name" placeholder="Adaeze" required/>
+          </div>
+          <div class="f-group">
+            <label for="aj-ln">Last Name *</label>
+            <input type="text" id="aj-ln" name="last_name" placeholder="Bello" required/>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-group">
+            <label for="aj-em">Email Address *</label>
+            <input type="email" id="aj-em" name="email" placeholder="you@email.com" required/>
+          </div>
+          <div class="f-group">
+            <label for="aj-ph">Phone / WhatsApp</label>
+            <input type="tel" id="aj-ph" name="phone" placeholder="+234 800 000 0000"/>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-group">
+            <label for="aj-country">Target Country *</label>
+            <select id="aj-country" name="target_country" required>
+              <option value="" disabled selected>Select a country…</option>
+              <option>United Kingdom</option>
+              <option>Canada</option>
+              <option>South Africa</option>
+              <option>United States</option>
+              <option>Undecided — advise me</option>
+            </select>
+          </div>
+          <div class="f-group">
+            <label for="aj-budget">Investment Budget Range *</label>
+            <select id="aj-budget" name="budget_range" required>
+              <option value="" disabled selected>Select a range…</option>
+              <option>Under $100,000</option>
+              <option>$100,000 – $250,000</option>
+              <option>$250,000 – $500,000</option>
+              <option>$500,000 – $1,000,000</option>
+              <option>Above $1,000,000</option>
+              <option>Prefer to discuss</option>
+            </select>
+          </div>
+        </div>
+        <div class="f-group">
+          <label for="aj-timeline">Investment Timeline *</label>
+          <select id="aj-timeline" name="timeline" required>
+            <option value="" disabled selected>When do you plan to invest?</option>
+            <option>Within 3 months</option>
+            <option>3 – 6 months</option>
+            <option>6 – 12 months</option>
+            <option>Over 12 months — researching for now</option>
+          </select>
+        </div>
+        <div class="f-group">
+          <label for="aj-msg">Your Investment Goals *</label>
+          <textarea id="aj-msg" name="message" placeholder="e.g. Buy-to-let apartment in Manchester for rental income; relocating family in 2 years…" required></textarea>
+        </div>
+        <button type="submit" class="f-btn">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Send Investment Enquiry
+        </button>
+        <div class="f-success">
+          ✓ Thank you — your enquiry has been received. We will prepare relevant market information and respond within one business day.
+        </div>
+        <div class="f-error-box" role="alert"></div>
+      </form>
     </div>
 
   </div>
@@ -285,9 +398,9 @@
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="foot-logo"/>
+        <img src="ao-logo-transparent.png" width="100" height="80" alt="Ayo Ogundairo & Co." class="foot-logo"/>
         <p>A licensed firm of Estate Surveyors and Valuers committed to outstanding professional services across Nigeria and beyond.</p>
-        <span class="foot-reg-note">NIESV Licensed · Abuja &amp; Lagos, Nigeria</span>
+        <span class="foot-reg-note">Est. [YEAR — PLACEHOLDER] · NIESV Licence No. [PLACEHOLDER]<br/>Abuja &amp; Lagos, Nigeria</span>
       </div>
       <div>
         <div class="foot-col-h">Services</div>
@@ -304,10 +417,14 @@
       <div>
         <div class="foot-col-h">Company</div>
         <div class="foot-links">
-          <a href="about.html"    class="foot-link">About Us</a>
-          <a href="services.html" class="foot-link">Our Services</a>
-          <a href="ajuzi.html"    class="foot-link">Ajuzi Property Consult</a>
-          <a href="contact.html"  class="foot-link">Contact &amp; Enquiries</a>
+          <a href="about.html"          class="foot-link">About Us</a>
+          <a href="services.html"       class="foot-link">Our Services</a>
+          <a href="listings.html"       class="foot-link">Property Listings</a>
+          <a href="track-record.html"   class="foot-link">Track Record &amp; Clients</a>
+          <a href="insights.html"       class="foot-link">Insights</a>
+          <a href="ajuzi.html"          class="foot-link">Ajuzi Property Consult</a>
+          <a href="contact.html"        class="foot-link">Contact &amp; Enquiries</a>
+          <a href="privacy-policy.html" class="foot-link">Privacy Policy</a>
         </div>
       </div>
     </div>
@@ -317,6 +434,15 @@
     </div>
   </div>
 </footer>
+
+  <!-- ───────────────────────────────
+       PLACEHOLDER — ANALYTICS (currently disabled)
+       Option A (free, privacy-friendly, no cookie banner needed):
+         1. Create a free account at https://www.goatcounter.com
+         2. Uncomment the script line below and replace YOURCODE
+       <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+       Option B: paste a Google Analytics 4 snippet here instead.
+       ─────────────────────────────── -->
 <script src="main.js"></script>
 </body>
 </html>
