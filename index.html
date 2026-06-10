@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Ayo Ogundairo & Co. — Licensed Estate Surveyors and Valuers in Abuja and Lagos, Nigeria. Property valuation, real estate consultancy, management and more."/>
+  <meta property="og:title" content="Ayo Ogundairo & Co. | Estate Surveyors & Valuers"/>
+  <meta property="og:description" content="Professional Estate Surveyors and Valuers serving Nigeria and beyond since establishment."/>
+  <meta property="og:image" content="ao-logo.png"/>
+  <meta property="og:type" content="website"/>
+  <title>Ayo Ogundairo & Co. | Estate Surveyors & Valuers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+  /* ── HOME-ONLY STYLES ─────────────────────────────── */
+
+  /* Hero */
+  #hero {
+    position: relative; min-height: 100vh;
+    display: flex; align-items: center;
+    background: var(--forest); overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1600&q=80') center/cover no-repeat;
+    opacity: 0.18;
+  }
+  .hero-shape {
+    position: absolute; right: -100px; bottom: -80px;
+    width: 580px; height: 580px;
+    background: var(--terra); border-radius: 62% 38% 46% 54%/60% 44% 56% 40%;
+    opacity: 0.1;
+  }
+  .hero-inner {
+    position: relative; z-index: 2;
+    width: 90%; max-width: 1260px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 380px;
+    gap: 72px; align-items: center; padding: 160px 0 100px;
+  }
+  .hero-eyebrow {
+    margin-bottom: 26px;
+    animation: fadeUp 0.8s 0.1s both;
+  }
+  .hero-h1 {
+    color: var(--white); margin-bottom: 26px;
+    animation: fadeUp 0.8s 0.25s both;
+  }
+  .hero-h1 em { color: var(--terra-warm); font-style: italic; }
+  .hero-lead {
+    color: rgba(255,255,255,0.66); font-size: 1.04rem;
+    max-width: 500px; margin-bottom: 42px; line-height: 1.8;
+    animation: fadeUp 0.8s 0.4s both;
+  }
+  .hero-btns {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    animation: fadeUp 0.8s 0.55s both;
+  }
+  /* Stats card */
+  .hero-panel {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 6px; padding: 38px 32px;
+    backdrop-filter: blur(8px);
+    animation: fadeUp 0.9s 0.5s both;
+  }
+  .stat-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 1px; background: rgba(255,255,255,0.08);
+    border-radius: 4px; overflow: hidden; margin-bottom: 28px;
+  }
+  .stat-cell { background: rgba(255,255,255,0.03); padding: 26px 20px; }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 2.6rem;
+    font-weight: 700; color: #E8875A;
+    line-height: 1; font-style: italic;
+    text-shadow: 0 1px 12px rgba(0,0,0,0.25);
+  }
+  .stat-lbl {
+    font-size: 0.7rem; font-weight: 600; color: rgba(255,255,255,0.58);
+    letter-spacing: 0.13em; text-transform: uppercase; margin-top: 6px;
+  }
+  .panel-note {
+    font-size: 0.82rem; color: rgba(255,255,255,0.38); line-height: 1.7;
+    border-top: 1px solid rgba(255,255,255,0.08); padding-top: 22px;
+  }
+  /* Scroll cue */
+  .scroll-cue {
+    position: absolute; bottom: 32px; left: 50%;
+    transform: translateX(-50%); z-index: 3;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+  .scroll-cue span {
+    font-size: 0.6rem; font-weight: 600; letter-spacing: 0.2em;
+    text-transform: uppercase; color: rgba(255,255,255,0.28);
+  }
+  .scroll-line {
+    width: 1px; height: 42px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.28), transparent);
+    animation: scrollPulse 2.2s 2s infinite;
+  }
+
+  /* ── INTRO STRIP ─────────────────────────────────── */
+  #intro { padding: 100px 0; background: var(--ivory); }
+  .intro-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 90px; align-items: center;
+  }
+  .intro-img-wrap { position: relative; }
+  .intro-img {
+    width: 100%; height: 480px; object-fit: cover; border-radius: 4px;
+  }
+  .intro-copy .eyebrow { margin-bottom: 18px; }
+  .intro-copy h2 { color: var(--forest); margin-bottom: 22px; }
+  .intro-copy > p { margin-bottom: 18px; }
+  .intro-pullquote {
+    margin: 28px 0; padding: 18px 22px;
+    border-left: 3px solid var(--terra);
+    background: var(--terra-pale); border-radius: 0 4px 4px 0;
+    font-family: 'Fraunces', serif; font-size: 1.15rem;
+    font-style: italic; color: var(--forest); line-height: 1.55;
+  }
+  .value-pills { display: flex; flex-wrap: wrap; gap: 9px; margin: 24px 0 32px; }
+  .pill {
+    padding: 8px 16px; background: var(--bone-mid);
+    border-radius: 100px; font-size: 0.78rem; font-weight: 600;
+    color: var(--forest); letter-spacing: 0.04em;
+    display: flex; align-items: center; gap: 7px;
+    transition: var(--ease); border: 1.5px solid transparent;
+  }
+  .pill:hover { background: var(--terra-pale); border-color: var(--terra); color: var(--terra); }
+  .pill-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--terra); flex-shrink: 0; }
+
+  /* ── SERVICES PREVIEW ────────────────────────────── */
+  #services-preview { padding: 110px 0; background: var(--forest); }
+  .svc-hdr {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    gap: 40px; margin-bottom: 60px;
+  }
+  .svc-hdr-left .eyebrow { margin-bottom: 16px; }
+  .svc-hdr-left h2 { color: var(--white); }
+  .svc-hdr-note {
+    font-size: 0.9rem; color: var(--moss); max-width: 300px;
+    text-align: right; line-height: 1.7;
+  }
+  .svc-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 2px; background: rgba(255,255,255,0.07);
+    border: 1.5px solid rgba(255,255,255,0.07);
+    border-radius: 6px; overflow: hidden; margin-bottom: 44px;
+  }
+  .svc-card {
+    background: rgba(255,255,255,0.035); padding: 40px 34px;
+    display: flex; flex-direction: column;
+    transition: background var(--ease); position: relative;
+    overflow: hidden;
+  }
+  .svc-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 0; background: var(--terra); transition: height var(--ease);
+  }
+  .svc-card:hover { background: rgba(255,255,255,0.07); }
+  .svc-card:hover::after { height: 3px; }
+  .svc-n {
+    font-family: 'Fraunces', serif; font-size: 3rem; font-weight: 700;
+    color: rgba(255,255,255,0.22); line-height: 1; margin-bottom: 18px;
+    font-style: italic; transition: color var(--ease);
+  }
+  .svc-card:hover .svc-n { color: rgba(212,103,61,0.55); }
+  .svc-icon {
+    width: 44px; height: 44px; border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; margin-bottom: 18px;
+    transition: var(--ease);
+  }
+  .svc-icon svg { width: 19px; height: 19px; stroke: var(--moss); transition: stroke var(--ease); }
+  .svc-card:hover .svc-icon { background: var(--terra); border-color: var(--terra); }
+  .svc-card:hover .svc-icon svg { stroke: var(--white); }
+  .svc-card h3 { color: var(--white); margin-bottom: 12px; font-size: 1.1rem; }
+  .svc-card p { font-size: 0.87rem; color: var(--moss); flex: 1; margin-bottom: 24px; line-height: 1.75; }
+  .svc-more {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--terra-warm);
+  }
+  .svc-more svg { width: 13px; height: 13px; stroke: currentColor; transition: transform 0.25s; }
+  .svc-card:hover .svc-more svg { transform: translateX(4px); }
+  .svc-footer {
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ── MVV STRIP ───────────────────────────────────── */
+  #mvv { padding: 110px 0; background: var(--bone); }
+  .mvv-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 2px; background: var(--bone-mid);
+    border: 1px solid var(--bone-deep); border-radius: 6px; overflow: hidden;
+  }
+  .mvv-card {
+    background: var(--ivory); padding: 50px 40px;
+    transition: background var(--ease);
+  }
+  .mvv-card:hover { background: var(--white); }
+  .mvv-num {
+    font-family: 'Fraunces', serif; font-size: 3.8rem; font-weight: 700;
+    color: var(--terra-pale); line-height: 1; margin-bottom: 14px;
+    font-style: italic; transition: color var(--ease);
+  }
+  .mvv-card:hover .mvv-num { color: var(--terra); }
+  .mvv-lbl {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--terra);
+    display: flex; align-items: center; gap: 8px; margin-bottom: 14px;
+  }
+  .mvv-lbl::before { content: ''; display: block; width: 18px; height: 1.5px; background: var(--terra); }
+  .mvv-card h3 { color: var(--forest); margin-bottom: 14px; font-size: 1.3rem; }
+  .mvv-card p { font-size: 0.88rem; line-height: 1.8; }
+
+  /* ── CTA BAND ────────────────────────────────────── */
+  #cta-band {
+    padding: 90px 0; background: var(--terra);
+    text-align: center; position: relative; overflow: hidden;
+  }
+  #cta-band::before {
+    content: ''; position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1400&q=60') center/cover no-repeat;
+    opacity: 0.08;
+  }
+  .cta-inner { position: relative; z-index: 2; }
+  #cta-band h2 { color: var(--white); margin-bottom: 16px; }
+  #cta-band p { color: rgba(255,255,255,0.75); max-width: 500px; margin: 0 auto 40px; }
+
+  /* ── RESPONSIVE HOME ─────────────────────────────── */
+  @media (max-width: 1024px) {
+    .hero-inner  { grid-template-columns: 1fr; gap: 52px; padding: 150px 0 90px; }
+    .hero-panel  { max-width: 480px; }
+    .stat-grid   { grid-template-columns: repeat(4,1fr); }
+    .intro-grid  { grid-template-columns: 1fr; gap: 60px; }
+    .intro-img-wrap { order: -1; }
+    .intro-img   { height: 380px; }
+    .svc-grid    { grid-template-columns: 1fr 1fr; }
+    .mvv-grid    { grid-template-columns: 1fr; }
+    .svc-hdr     { flex-direction: column; align-items: flex-start; }
+    .svc-hdr-note { text-align: left; }
+  }
+  @media (max-width: 640px) {
+    .svc-grid  { grid-template-columns: 1fr; }
+    .stat-grid { grid-template-columns: 1fr 1fr; }
+    .hero-btns { flex-direction: column; }
+  }
+  @keyframes scrollPulse {
+    0%,100% { opacity: 0.28; }
+    50%      { opacity: 0.7;  }
+  }
+  </style>
+</head>
+<body>
+
+<!-- ═══════ NAVBAR ═══════ -->
+<nav id="navbar">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">
+      <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="nav-logo-img"/>
+      <div class="nav-logo-text">
+        <div class="firm">Ayo Ogundairo &amp; Co.</div>
+        <div class="sub">Estate Surveyors &amp; Valuers</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html"  class="nav-link active" data-page="index.html">Home</a>
+      <a href="about.html"  class="nav-link" data-page="about.html">About</a>
+      <div class="nav-dropdown">
+        <a href="services.html" class="nav-link" data-page="services.html">Services ▾</a>
+        <div class="nav-dropdown-menu"><div class="nav-dropdown-menu-panel">
+          <a href="service-valuation.html">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html">Real Estate Consultancy</a>
+          <a href="service-management.html">Property Management</a>
+          <a href="service-facility.html">Facility Management</a>
+          <a href="service-project.html">Project Management</a>
+          <a href="service-feasibility.html">Feasibility Studies</a>
+          <a href="service-agency.html">Real Estate Agency</a>
+        </div></div>
+      </div>
+      <a href="ajuzi.html"  class="nav-link" data-page="ajuzi.html">Ajuzi Consult</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Enquire Now</a>
+    <button class="hamburger" id="ham" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="ajuzi.html">Ajuzi Consult</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-shape"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="eyebrow eyebrow--light hero-eyebrow">
+        Licensed Estate Surveyors · Abuja &amp; Lagos, Nigeria
+      </div>
+      <h1 class="hero-h1">
+        Property Expertise<br/>
+        You Can <em>Build</em><br/>
+        Your Future On
+      </h1>
+      <p class="hero-lead">A professional firm of Estate Surveyors and Valuers — serving individuals, banks, corporations and government agencies with rigour, honesty and dedication.</p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn--terra">
+          Make an Enquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="services.html" class="btn btn--outline-w">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="stat-grid">
+        <div class="stat-cell">
+          <div class="stat-num" data-count="2" data-suffix="+">2+</div>
+          <div class="stat-lbl">Office Locations</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-count="7">7</div>
+          <div class="stat-lbl">Service Areas</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-count="4">4</div>
+          <div class="stat-lbl">Intl. Markets</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">20+</div>
+          <div class="stat-lbl">Years Combined Expertise</div>
+        </div>
+      </div>
+      <p class="panel-note">Serving individuals, banks, corporate organisations and government agencies across Nigeria and internationally.</p>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════ TICKER ═══════ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <span class="ticker-item">Property Valuation <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Real Estate Consultancy <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Property Management <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Facility Management <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Project Management <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Feasibility Studies <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Real Estate Agency <span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- ═══════ INTRO / ABOUT SNAPSHOT ═══════ -->
+<section id="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="intro-img-wrap rv">
+        <img class="intro-img"
+          src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=82"
+          alt="Ayo Ogundairo & Co. professionals at work" loading="lazy"/>
+      </div>
+      <div class="intro-copy rv rv-d2">
+        <div class="eyebrow">Who We Are</div>
+        <h2>Professional Standards.<br/>Market Intelligence.<br/>Client Focus.</h2>
+        <p>Ayo Ogundairo &amp; Co. is a licensed firm of Estate Surveyors and Valuers with offices in Abuja and Lagos. Our young but seasoned team encompasses all aspects of the Estate Surveying and Valuation Profession.</p>
+        <p>We serve individuals, banks, corporate organisations, and State and Federal Government agencies — bringing rigorous research and professional standards to every brief.</p>
+        <blockquote class="intro-pullquote">
+          "Our foundation is professionalism. We partner with clients and focus on what they want to achieve."
+        </blockquote>
+        <div class="value-pills">
+          <span class="pill"><span class="pill-dot"></span>Professionalism</span>
+          <span class="pill"><span class="pill-dot"></span>Client Satisfaction</span>
+          <span class="pill"><span class="pill-dot"></span>Innovativeness</span>
+          <span class="pill"><span class="pill-dot"></span>Honesty</span>
+          <span class="pill"><span class="pill-dot"></span>Dedication</span>
+        </div>
+        <a href="about.html" class="btn btn--forest">
+          More About Us
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SERVICES PREVIEW (6 cards, link to full page) ═══════ -->
+<section id="services-preview">
+  <div class="container">
+    <div class="svc-hdr rv">
+      <div class="svc-hdr-left">
+        <div class="eyebrow eyebrow--light">What We Do</div>
+        <h2>Seven Specialist Practice Areas</h2>
+      </div>
+      <p class="svc-hdr-note">Every engagement driven by high professional standards and rigorous market research.</p>
+    </div>
+    <div class="svc-grid rv">
+      <div class="svc-card">
+        <div class="svc-n">01</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Property &amp; Asset Valuation</h3>
+        <p>Buildings, Chattels, Plant &amp; Machinery, Stock Exchange Quotations, Insurance and Taxation — underpinned by professional standards and market research.</p>
+        <a href="service-valuation.html" class="svc-more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="svc-card">
+        <div class="svc-n">02</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+        <h3>Real Estate Consultancy</h3>
+        <p>Unbiased end-to-end advisory backed by rigorous research of local and international markets to inform investment decisions.</p>
+        <a href="service-consultancy.html" class="svc-more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="svc-card">
+        <div class="svc-n">03</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Property Management</h3>
+        <p>Commercial, Residential and Industrial Properties managed end-to-end — tenant selection, rent accounting, maintenance and lease renewals.</p>
+        <a href="service-management.html" class="svc-more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="svc-card">
+        <div class="svc-n">04</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Facility Management</h3>
+        <p>Integration, control and supervision of multi-disciplinary activities within the built environment — people, place and performance.</p>
+        <a href="service-facility.html" class="svc-more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="svc-card">
+        <div class="svc-n">05</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <h3>Project Management</h3>
+        <p>Consultant co-coordinators for real estate development — monitoring, risk, tender preparation, and pre-letting negotiation.</p>
+        <a href="service-project.html" class="svc-more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="svc-card">
+        <div class="svc-n">06–07</div>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+        <h3>Feasibility Studies &amp; Agency</h3>
+        <p>Cash flow forecasts and viability analyses for proposed developments, plus full real estate agency for letting, sales and acquisitions.</p>
+        <a href="services.html" class="svc-more">View All Services <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+    <div class="svc-footer rv">
+      <a href="services.html" class="btn btn--outline-w">View All Services &amp; Details</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ MVV ═══════ -->
+<section id="mvv">
+  <div class="container">
+    <div class="section-intro rv">
+      <div class="eyebrow">Our Purpose</div>
+      <h2>What Drives Every Engagement</h2>
+    </div>
+    <div class="mvv-grid rv">
+      <div class="mvv-card">
+        <div class="mvv-num">01</div>
+        <div class="mvv-lbl">Mission</div>
+        <h3>Client Happiness, Always</h3>
+        <p>To ensure our clients' happiness by delivering outstanding professional services that exceed all rival organisations — locally and internationally.</p>
+      </div>
+      <div class="mvv-card">
+        <div class="mvv-num">02</div>
+        <div class="mvv-lbl">Vision</div>
+        <h3>World-Class, Beyond Africa</h3>
+        <p>To be a world-class real estate firm with presence beyond the shores of Africa, bridging the gap in the real estate sector for many.</p>
+      </div>
+      <div class="mvv-card">
+        <div class="mvv-num">03</div>
+        <div class="mvv-lbl">Our Values</div>
+        <h3>The Standard We Hold Daily</h3>
+        <p>Honesty. Dedication. Great Client Relations. Perseverance. These are not aspirations — they are the daily standard of every engagement we undertake.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CTA BAND ═══════ -->
+<section id="cta-band">
+  <div class="container">
+    <div class="cta-inner rv">
+      <h2>Ready to Discuss Your Property Needs?</h2>
+      <p>Whether it's a valuation, management brief, or investment advice — our team responds within one business day.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn--forest">
+          Make an Enquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="ajuzi.html" class="btn btn--outline-w">Ajuzi International</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="foot-logo"/>
+        <p>A licensed firm of Estate Surveyors and Valuers committed to outstanding professional services across Nigeria and beyond.</p>
+        <span class="foot-reg-note">NIESV Licensed · Abuja &amp; Lagos, Nigeria</span>
+      </div>
+      <div>
+        <div class="foot-col-h">Services</div>
+        <div class="foot-links">
+          <a href="service-valuation.html"   class="foot-link">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html" class="foot-link">Real Estate Consultancy</a>
+          <a href="service-management.html"  class="foot-link">Property Management</a>
+          <a href="service-facility.html"    class="foot-link">Facility Management</a>
+          <a href="service-project.html"     class="foot-link">Project Management</a>
+          <a href="service-feasibility.html" class="foot-link">Feasibility Studies</a>
+          <a href="service-agency.html"      class="foot-link">Real Estate Agency</a>
+        </div>
+      </div>
+      <div>
+        <div class="foot-col-h">Company</div>
+        <div class="foot-links">
+          <a href="about.html"   class="foot-link">About Us</a>
+          <a href="services.html" class="foot-link">Our Services</a>
+          <a href="ajuzi.html"   class="foot-link">Ajuzi Property Consult</a>
+          <a href="contact.html" class="foot-link">Contact &amp; Enquiries</a>
+        </div>
+        <div class="foot-col-h" style="margin-top:28px">Offices</div>
+        <div class="foot-links">
+          <span class="foot-link" style="cursor:default;color:rgba(255,255,255,0.25)">Garki II, Abuja — HQ</span>
+          <span class="foot-link" style="cursor:default;color:rgba(255,255,255,0.25)">Lagos — Western Territory</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="foot-copy">© 2026 Ayo Ogundairo &amp; Co. All Rights Reserved.</span>
+      <span class="foot-legal">Estate Surveyors &amp; Valuers · Nigeria</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

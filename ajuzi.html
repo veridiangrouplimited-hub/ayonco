@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Ajuzi Property Consult — Sister company of Ayo Ogundairo & Co. International real estate investment in the UK, Canada, South Africa and USA for Nigerian and African investors."/>
+  <title>Ajuzi Property Consult | Ayo Ogundairo &amp; Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+  .ajuzi-body { padding: 90px 0 120px; }
+
+  /* Intro */
+  .ajuzi-intro {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 90px; align-items: start; margin-bottom: 100px;
+  }
+  .aj-copy .eyebrow { margin-bottom: 18px; }
+  .aj-copy h2 { color: var(--forest); margin-bottom: 24px; }
+  .aj-copy > p { margin-bottom: 18px; }
+  .aj-copy .note {
+    margin-top: 28px; padding: 20px 24px;
+    background: var(--terra-pale); border-left: 3px solid var(--terra);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.9rem; line-height: 1.75; color: var(--forest);
+  }
+
+  /* Dark panel */
+  .aj-panel {
+    background: var(--forest); border-radius: 6px;
+    padding: 52px 44px; position: relative; overflow: hidden;
+  }
+  .aj-panel::before {
+    content: ''; position: absolute; top: -80px; right: -80px;
+    width: 320px; height: 320px; border-radius: 50%;
+    background: var(--terra); opacity: 0.07;
+  }
+  .aj-panel-eyebrow {
+    font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--terra-warm);
+    margin-bottom: 10px; display: flex; align-items: center; gap: 8px;
+  }
+  .aj-panel-eyebrow::before { content: ''; width: 16px; height: 1px; background: var(--terra-warm); display: block; }
+  .aj-panel-name {
+    font-family: 'Fraunces', serif; font-size: 2.2rem;
+    font-weight: 700; color: var(--white); font-style: italic;
+    line-height: 1.15; margin-bottom: 6px;
+  }
+  .aj-panel-sub {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--moss); margin-bottom: 36px;
+  }
+  .aj-divider { height: 1px; background: rgba(255,255,255,0.1); margin-bottom: 32px; }
+  .aj-panel p { font-size: 0.9rem; color: rgba(255,255,255,0.58); line-height: 1.8; position: relative; z-index: 2; }
+
+  /* Markets */
+  .markets-section { margin-bottom: 80px; }
+  .markets-section h2 { color: var(--forest); margin-bottom: 40px; }
+  .markets-grid {
+    display: grid; grid-template-columns: repeat(2,1fr); gap: 16px;
+  }
+  .mkt-card {
+    background: var(--ivory); border: 1.5px solid var(--bone-deep);
+    border-radius: var(--radius); padding: 36px 32px;
+    transition: var(--ease); display: flex; gap: 24px; align-items: flex-start;
+  }
+  .mkt-card:hover {
+    border-color: var(--terra); background: var(--terra-pale);
+    transform: translateY(-4px);
+  }
+  .mkt-flag { font-size: 2.4rem; flex-shrink: 0; line-height: 1; }
+  .mkt-card h3 { color: var(--forest); margin-bottom: 8px; font-size: 1.2rem; }
+  .mkt-card p { font-size: 0.87rem; line-height: 1.75; }
+
+  /* How it works */
+  .how-section {
+    background: var(--forest); border-radius: 6px;
+    padding: 72px 64px; margin-bottom: 80px;
+  }
+  .how-section .eyebrow { color: var(--terra-warm); margin-bottom: 16px; }
+  .how-section .eyebrow::before { background: var(--terra-warm); }
+  .how-section h2 { color: var(--white); margin-bottom: 52px; }
+  .steps-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 32px; }
+  .step { position: relative; }
+  .step-num {
+    font-family: 'Fraunces', serif; font-size: 3rem; font-weight: 700;
+    color: rgba(255,255,255,0.08); line-height: 1; margin-bottom: 12px;
+    font-style: italic;
+  }
+  .step h3 { color: var(--white); font-size: 1rem; margin-bottom: 10px; }
+  .step p { font-size: 0.85rem; color: rgba(255,255,255,0.5); line-height: 1.75; }
+  .step-line {
+    position: absolute; top: 24px; left: 100%; width: 100%;
+    height: 1px; background: rgba(255,255,255,0.1);
+    display: none;
+  }
+  .step:not(:last-child) .step-line { display: block; }
+
+  @media (max-width: 1024px) {
+    .ajuzi-intro { grid-template-columns: 1fr; gap: 52px; }
+    .markets-grid { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr 1fr; }
+    .how-section { padding: 52px 40px; }
+  }
+  @media (max-width: 640px) {
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">
+      <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="nav-logo-img"/>
+      <div class="nav-logo-text">
+        <div class="firm">Ayo Ogundairo &amp; Co.</div>
+        <div class="sub">Estate Surveyors &amp; Valuers</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html"   class="nav-link" data-page="index.html">Home</a>
+      <a href="about.html"   class="nav-link" data-page="about.html">About</a>
+      <div class="nav-dropdown">
+        <a href="services.html" class="nav-link" data-page="services.html">Services ▾</a>
+        <div class="nav-dropdown-menu"><div class="nav-dropdown-menu-panel">
+          <a href="service-valuation.html">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html">Real Estate Consultancy</a>
+          <a href="service-management.html">Property Management</a>
+          <a href="service-facility.html">Facility Management</a>
+          <a href="service-project.html">Project Management</a>
+          <a href="service-feasibility.html">Feasibility Studies</a>
+          <a href="service-agency.html">Real Estate Agency</a>
+        </div></div>
+      </div>
+      <a href="ajuzi.html"   class="nav-link active" data-page="ajuzi.html">Ajuzi Consult</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Enquire Now</a>
+    <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html">Home</a><a href="about.html">About</a>
+  <a href="services.html">Services</a><a href="ajuzi.html">Ajuzi Consult</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- BANNER -->
+<div class="page-banner">
+  <div class="container page-banner-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Ajuzi Property Consult</span></div>
+    <div class="eyebrow eyebrow--light">International Division</div>
+    <h1>Investing Abroad?<br/>We Remove the Complexity.</h1>
+    <p>Our sister company helps Nigerians and Africans invest in real estate across the UK, Canada, South Africa and the United States.</p>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <span class="ticker-item">United Kingdom <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Canada <span class="ticker-dot"></span></span>
+    <span class="ticker-item">South Africa <span class="ticker-dot"></span></span>
+    <span class="ticker-item">United States <span class="ticker-dot"></span></span>
+    <span class="ticker-item">International Investment <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Market Study &amp; Due Diligence <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Foreign Buyer Support <span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="ajuzi-body">
+  <div class="container">
+
+    <!-- Intro -->
+    <div class="ajuzi-intro">
+      <div class="aj-copy rv">
+        <div class="eyebrow">About Ajuzi</div>
+        <h2>Your Trusted Partner for International Property Investment</h2>
+        <p>Ajuzi Property Consult is a company of international Real Estate consultants — the sister company of Ayo Ogundairo &amp; Co. — with its niche being foreign real estate investment for Nigerians and Africans.</p>
+        <p>We are targeted at Nigerians and Africans who are interested in undertaking real estate investments in the United Kingdom, Canada, South Africa and the United States of America. We help to take the stress out of house-hunting as a foreign buyer, and bring to light good opportunities that are usually overlooked.</p>
+        <p>Whether you are looking to let, buy, or invest internationally, Ajuzi Property Consult provides the full market study, due diligence, and end-to-end support to ensure you get a fair deal wherever you are investing.</p>
+        <div class="note">Ajuzi Property Consult is well positioned to professionally and intensively provide the required market study and due diligence on proposed projects to end users — ensuring informed, risk-managed investment decisions.</div>
+        <a href="contact.html" class="btn btn--terra" style="margin-top:32px">
+          Start a Conversation
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="aj-panel rv rv-d2">
+        <div class="aj-panel-eyebrow">Sister Company</div>
+        <div class="aj-panel-name">Ajuzi Property Consult</div>
+        <div class="aj-panel-sub">International Real Estate Consultants</div>
+        <div class="aj-divider"></div>
+        <p>A company of international Real Estate consultants with its niche being foreign real estate investment. We are targeted at Nigerians and Africans looking to invest in real estate in the United Kingdom, Canada, South Africa and the United States of America.</p>
+        <br/>
+        <p style="color:rgba(255,255,255,0.38);font-size:0.82rem;position:relative;z-index:2">Sister company of Ayo Ogundairo &amp; Co. — Estate Surveyors &amp; Valuers</p>
+      </div>
+    </div>
+
+    <!-- Markets -->
+    <div class="markets-section rv">
+      <h2>Markets We Cover</h2>
+      <div class="markets-grid">
+        <div class="mkt-card">
+          <div class="mkt-flag">🇬🇧</div>
+          <div>
+            <h3>United Kingdom</h3>
+            <p>London, Manchester, Birmingham and beyond. We navigate the UK property market on your behalf — identifying opportunities in residential, buy-to-let and commercial sectors that match your investment goals.</p>
+          </div>
+        </div>
+        <div class="mkt-card">
+          <div class="mkt-flag">🇨🇦</div>
+          <div>
+            <h3>Canada</h3>
+            <p>Toronto, Calgary, Vancouver and other high-growth markets. We help African investors understand Canadian real estate regulations, financing options and market dynamics before committing capital.</p>
+          </div>
+        </div>
+        <div class="mkt-card">
+          <div class="mkt-flag">🇿🇦</div>
+          <div>
+            <h3>South Africa</h3>
+            <p>Cape Town, Johannesburg and Durban. With its well-developed property market and proximity, South Africa offers accessible entry points for African investors — we know the landscape.</p>
+          </div>
+        </div>
+        <div class="mkt-card">
+          <div class="mkt-flag">🇺🇸</div>
+          <div>
+            <h3>United States of America</h3>
+            <p>Multiple states covering residential, commercial and multi-family investment opportunities. We provide the market intelligence and due diligence needed to invest with confidence from Africa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="how-section rv">
+      <div class="eyebrow eyebrow--light">Our Process</div>
+      <h2>How We Work With You</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Initial Consultation</h3>
+          <p>We discuss your investment goals, budget, preferred markets and risk appetite — at no obligation.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Market Study</h3>
+          <p>We conduct a rigorous market study of your target location — identifying opportunities and surfacing data-backed insights.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Due Diligence</h3>
+          <p>Full due diligence on selected properties — legal checks, valuation, yield analysis and risk assessment.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Acquisition Support</h3>
+          <p>We support you through the transaction — from offer to completion — ensuring you get a fair deal at every stage.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="rv" style="text-align:center;padding:20px 0">
+      <h2 style="color:var(--forest);margin-bottom:14px">Ready to Explore International Investment?</h2>
+      <p style="color:var(--ink-muted);max-width:480px;margin:0 auto 36px">Send us a brief outline of your investment goals and we will schedule a no-obligation consultation.</p>
+      <a href="contact.html" class="btn btn--forest">
+        Make an Enquiry
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="foot-logo"/>
+        <p>A licensed firm of Estate Surveyors and Valuers committed to outstanding professional services across Nigeria and beyond.</p>
+        <span class="foot-reg-note">NIESV Licensed · Abuja &amp; Lagos, Nigeria</span>
+      </div>
+      <div>
+        <div class="foot-col-h">Services</div>
+        <div class="foot-links">
+          <a href="service-valuation.html"   class="foot-link">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html" class="foot-link">Real Estate Consultancy</a>
+          <a href="service-management.html"  class="foot-link">Property Management</a>
+          <a href="service-facility.html"    class="foot-link">Facility Management</a>
+          <a href="service-project.html"     class="foot-link">Project Management</a>
+          <a href="service-feasibility.html" class="foot-link">Feasibility Studies</a>
+          <a href="service-agency.html"      class="foot-link">Real Estate Agency</a>
+        </div>
+      </div>
+      <div>
+        <div class="foot-col-h">Company</div>
+        <div class="foot-links">
+          <a href="about.html"    class="foot-link">About Us</a>
+          <a href="services.html" class="foot-link">Our Services</a>
+          <a href="ajuzi.html"    class="foot-link">Ajuzi Property Consult</a>
+          <a href="contact.html"  class="foot-link">Contact &amp; Enquiries</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="foot-copy">© 2026 Ayo Ogundairo &amp; Co. All Rights Reserved.</span>
+      <span class="foot-legal">Estate Surveyors &amp; Valuers · Nigeria</span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

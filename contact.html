@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Contact Ayo Ogundairo & Co. — Estate Surveyors and Valuers in Abuja and Lagos. Send an enquiry and we will respond within one business day."/>
+  <title>Contact Us | Ayo Ogundairo &amp; Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+  .contact-body { padding: 90px 0 120px; }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1.35fr;
+    gap: 80px; align-items: start;
+  }
+  /* Info column */
+  .c-info .eyebrow { margin-bottom: 18px; }
+  .c-info h2 { color: var(--forest); margin-bottom: 22px; }
+  .c-info > p { margin-bottom: 36px; }
+  .c-details { display: flex; flex-direction: column; gap: 24px; margin-bottom: 36px; }
+  .c-detail { display: flex; gap: 16px; align-items: flex-start; }
+  .c-icon {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--ivory); border: 1.5px solid var(--bone-deep);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    transition: var(--ease);
+  }
+  .c-detail:hover .c-icon { background: var(--terra-pale); border-color: var(--terra); }
+  .c-icon svg { width: 18px; height: 18px; stroke: var(--terra); }
+  .c-lbl {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--ink-muted); margin-bottom: 4px;
+  }
+  .c-val { font-size: 0.92rem; color: var(--forest); font-weight: 500; line-height: 1.5; }
+  .wa-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 13px 26px; background: #25D366; color: var(--white);
+    border-radius: var(--radius); font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 0.07em; text-transform: uppercase; transition: var(--ease);
+    margin-bottom: 40px;
+  }
+  .wa-btn:hover { background: #1aad52; }
+  .wa-btn svg { width: 18px; height: 18px; }
+  /* Office cards mini */
+  .office-mini-grid { display: flex; flex-direction: column; gap: 14px; }
+  .office-mini {
+    padding: 20px 22px; background: var(--bone);
+    border: 1.5px solid var(--bone-deep); border-radius: var(--radius);
+    transition: var(--ease);
+  }
+  .office-mini:hover { border-color: var(--terra); background: var(--terra-pale); }
+  .om-tag {
+    font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--terra); margin-bottom: 6px;
+  }
+  .om-name { font-weight: 600; color: var(--forest); font-size: 0.95rem; margin-bottom: 4px; }
+  .om-address { font-size: 0.82rem; color: var(--ink-muted); line-height: 1.6; }
+
+  /* Form column */
+  .c-form-box {
+    background: var(--ivory); border-radius: var(--radius);
+    padding: 52px 48px; border: 1.5px solid var(--bone-deep);
+  }
+  .form-head {
+    font-family: 'Fraunces', serif; font-size: 2rem;
+    color: var(--forest); margin-bottom: 6px; font-style: italic;
+  }
+  .form-sub { font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 32px; }
+  .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .f-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .f-group label {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--ink-muted);
+  }
+  .f-group input,
+  .f-group select,
+  .f-group textarea {
+    padding: 13px 16px; border: 1.5px solid var(--bone-deep);
+    border-radius: var(--radius); font-family: 'Instrument Sans', sans-serif;
+    font-size: 0.9rem; color: var(--ink); background: var(--bone);
+    transition: border-color var(--ease), background var(--ease); width: 100%;
+  }
+  .f-group input:focus,
+  .f-group select:focus,
+  .f-group textarea:focus {
+    outline: none; border-color: var(--terra); background: var(--white);
+    box-shadow: 0 0 0 3px rgba(196,81,42,0.1);
+  }
+  .f-group select { appearance: none; cursor: pointer; }
+  .f-group textarea { min-height: 120px; resize: vertical; }
+  .f-btn {
+    width: 100%; padding: 16px;
+    background: var(--forest); color: var(--white);
+    border: 2px solid var(--forest); border-radius: var(--radius);
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 0.83rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; transition: var(--ease); cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+  }
+  .f-btn:hover { background: var(--terra); border-color: var(--terra); }
+  .f-success {
+    display: none; margin-top: 18px; padding: 18px 20px;
+    background: rgba(60,170,90,0.07);
+    border: 1.5px solid rgba(60,170,90,0.25);
+    border-radius: var(--radius);
+    font-size: 0.88rem; color: var(--forest); font-weight: 500; line-height: 1.6;
+  }
+
+  @media (max-width: 1024px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 52px; }
+  }
+  @media (max-width: 640px) {
+    .c-form-box { padding: 36px 26px; }
+    .f-row { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">
+      <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="nav-logo-img"/>
+      <div class="nav-logo-text">
+        <div class="firm">Ayo Ogundairo &amp; Co.</div>
+        <div class="sub">Estate Surveyors &amp; Valuers</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html"   class="nav-link" data-page="index.html">Home</a>
+      <a href="about.html"   class="nav-link" data-page="about.html">About</a>
+      <div class="nav-dropdown">
+        <a href="services.html" class="nav-link" data-page="services.html">Services ▾</a>
+        <div class="nav-dropdown-menu"><div class="nav-dropdown-menu-panel">
+          <a href="service-valuation.html">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html">Real Estate Consultancy</a>
+          <a href="service-management.html">Property Management</a>
+          <a href="service-facility.html">Facility Management</a>
+          <a href="service-project.html">Project Management</a>
+          <a href="service-feasibility.html">Feasibility Studies</a>
+          <a href="service-agency.html">Real Estate Agency</a>
+        </div></div>
+      </div>
+      <a href="ajuzi.html"   class="nav-link" data-page="ajuzi.html">Ajuzi Consult</a>
+      <a href="contact.html" class="nav-link active" data-page="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Enquire Now</a>
+    <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html">Home</a><a href="about.html">About</a>
+  <a href="services.html">Services</a><a href="ajuzi.html">Ajuzi Consult</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- BANNER -->
+<div class="page-banner">
+  <div class="container page-banner-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Contact Us</span></div>
+    <div class="eyebrow eyebrow--light">Get In Touch</div>
+    <h1>Let's Discuss Your<br/>Property Needs</h1>
+    <p>We respond to every enquiry within one business day. All correspondence is confidential.</p>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="contact-body">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="c-info rv">
+        <div class="eyebrow">Contact Information</div>
+        <h2>Reach Us Directly</h2>
+        <p>Whether you need a professional valuation, property management, a feasibility study, or investment advice — our team is ready to help.</p>
+        <div class="c-details">
+          <div class="c-detail">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="c-lbl">Email</div>
+              <div class="c-val">info@ayoogundairoandco.com</div>
+            </div>
+          </div>
+          <div class="c-detail">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.42 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.4a16 16 0 0 0 5.68 5.68l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.06 16z"/></svg>
+            </div>
+            <div>
+              <div class="c-lbl">Phone / WhatsApp</div>
+              <div class="c-val">+234 — (Update with firm number)</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/2340000000000" class="wa-btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.126 1.535 5.856L.057 23.272a.75.75 0 0 0 .916.985l5.42-1.556A11.951 11.951 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.694-.539-5.212-1.473l-.374-.223-3.876 1.113 1.075-3.9-.244-.385A9.955 9.955 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <div class="office-mini-grid">
+          <div class="office-mini">
+            <div class="om-tag">Head Office — Abuja</div>
+            <div class="om-name">Garki II, Abuja FCT</div>
+            <div class="om-address">Plot 1599, Goshen Close, Off Oka Akoko Street,<br/>Off Lagos Street, Garki II, Abuja</div>
+          </div>
+          <div class="office-mini">
+            <div class="om-tag">Branch Office — Lagos</div>
+            <div class="om-name">Lagos — Western Territory</div>
+            <div class="om-address">Covering Lagos market and the entire Western Territory</div>
+          </div>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="c-form-box rv rv-d2">
+        <h3 class="form-head">Send an Enquiry</h3>
+        <p class="form-sub">All enquiries are confidential. We respond within one business day.</p>
+        <form id="enquiryForm" novalidate>
+          <div class="f-row">
+            <div class="f-group">
+              <label for="fn">First Name *</label>
+              <input type="text" id="fn" name="fn" placeholder="Emeka" required/>
+            </div>
+            <div class="f-group">
+              <label for="ln">Last Name *</label>
+              <input type="text" id="ln" name="ln" placeholder="Okafor" required/>
+            </div>
+          </div>
+          <div class="f-group">
+            <label for="org">Organisation</label>
+            <input type="text" id="org" name="org" placeholder="Bank, Government Agency, Company…"/>
+          </div>
+          <div class="f-group">
+            <label for="em">Email Address *</label>
+            <input type="email" id="em" name="em" placeholder="you@organisation.com" required/>
+          </div>
+          <div class="f-group">
+            <label for="ph">Phone / WhatsApp</label>
+            <input type="tel" id="ph" name="ph" placeholder="+234 800 000 0000"/>
+          </div>
+          <div class="f-group">
+            <label for="sv">Service of Interest *</label>
+            <select id="sv" name="sv" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option>Property &amp; Asset Valuation</option>
+              <option>Real Estate Consultancy</option>
+              <option>Property Management</option>
+              <option>Facility Management</option>
+              <option>Project Management</option>
+              <option>Feasibility / Viability Studies</option>
+              <option>Real Estate Agency</option>
+              <option>Ajuzi International Investment</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="f-group">
+            <label for="msg">Your Message *</label>
+            <textarea id="msg" name="msg" placeholder="Briefly describe your property needs…" required></textarea>
+          </div>
+          <button type="submit" class="f-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Enquiry
+          </button>
+          <div class="f-success" id="fSuccess">
+            ✓ Thank you — your enquiry has been received. We will respond within one business day.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="ao-logo.png" alt="Ayo Ogundairo & Co." class="foot-logo"/>
+        <p>A licensed firm of Estate Surveyors and Valuers committed to outstanding professional services across Nigeria and beyond.</p>
+        <span class="foot-reg-note">NIESV Licensed · Abuja &amp; Lagos, Nigeria</span>
+      </div>
+      <div>
+        <div class="foot-col-h">Services</div>
+        <div class="foot-links">
+          <a href="service-valuation.html"   class="foot-link">Property &amp; Asset Valuation</a>
+          <a href="service-consultancy.html" class="foot-link">Real Estate Consultancy</a>
+          <a href="service-management.html"  class="foot-link">Property Management</a>
+          <a href="service-facility.html"    class="foot-link">Facility Management</a>
+          <a href="service-project.html"     class="foot-link">Project Management</a>
+          <a href="service-feasibility.html" class="foot-link">Feasibility Studies</a>
+          <a href="service-agency.html"      class="foot-link">Real Estate Agency</a>
+        </div>
+      </div>
+      <div>
+        <div class="foot-col-h">Company</div>
+        <div class="foot-links">
+          <a href="about.html"    class="foot-link">About Us</a>
+          <a href="services.html" class="foot-link">Our Services</a>
+          <a href="ajuzi.html"    class="foot-link">Ajuzi Property Consult</a>
+          <a href="contact.html"  class="foot-link">Contact &amp; Enquiries</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="foot-copy">© 2026 Ayo Ogundairo &amp; Co. All Rights Reserved.</span>
+      <span class="foot-legal">Estate Surveyors &amp; Valuers · Nigeria</span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
