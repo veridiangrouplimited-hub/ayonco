@@ -1,0 +1,6 @@
+# Ayo Ogundairo & Co. — robots.txt
+User-agent: *
+Allow: /
+
+# PLACEHOLDER: confirm the live domain
+Sitemap: https://www.ayoogundairoandco.com/sitemap.xml
