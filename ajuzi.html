@@ -41,8 +41,9 @@
 
   /* Dark panel */
   .aj-panel {
-    background: var(--forest); border-radius: 6px;
+    background: var(--forest); border-radius: var(--radius-lg);
     padding: 52px 44px; position: relative; overflow: hidden;
+    box-shadow: var(--shadow-panel);
   }
   .aj-panel::before {
     content: ''; position: absolute; top: -80px; right: -80px;
@@ -75,12 +76,12 @@
   }
   .mkt-card {
     background: var(--ivory); border: 1.5px solid var(--bone-deep);
-    border-radius: var(--radius); padding: 36px 32px;
+    border-radius: var(--radius-lg); padding: 36px 32px;
     transition: var(--ease); display: flex; gap: 24px; align-items: flex-start;
   }
   .mkt-card:hover {
     border-color: var(--terra); background: var(--terra-pale);
-    transform: translateY(-4px);
+    transform: translateY(-4px); box-shadow: var(--shadow-card);
   }
   .mkt-flag { font-size: 2.4rem; flex-shrink: 0; line-height: 1; }
   .mkt-card h3 { color: var(--forest); margin-bottom: 8px; font-size: 1.2rem; }
@@ -88,7 +89,7 @@
 
   /* How it works */
   .how-section {
-    background: var(--forest); border-radius: 6px;
+    background: var(--forest); border-radius: var(--radius-lg);
     padding: 72px 64px; margin-bottom: 80px;
   }
   .how-section .eyebrow { color: var(--terra-warm); margin-bottom: 16px; }
@@ -319,7 +320,7 @@
         <p style="color:var(--ink-muted);max-width:520px;margin:0 auto">Tell us your goals and we will schedule a no-obligation consultation. The detail below helps us prepare market data for your target country before we speak.</p>
       </div>
       <form data-enquiry data-subject="Ajuzi International investment enquiry" novalidate
-            style="max-width:720px;margin:0 auto;background:var(--ivory);border:1.5px solid var(--bone-deep);border-radius:6px;padding:48px 44px">
+            style="max-width:720px;margin:0 auto;background:var(--ivory);border:1.5px solid var(--bone-deep);border-radius:var(--radius-lg);padding:48px 44px;box-shadow:var(--shadow-panel)">
         <div class="f-row">
           <div class="f-group">
             <label for="aj-fn">First Name *</label>

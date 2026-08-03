@@ -270,6 +270,22 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.appendChild(wa);
   }
 
+  /* ── 10b. FAQ: question list + reveal panel ───── */
+  const faqList  = document.querySelector('.faq-qlist');
+  const faqPanel = document.querySelector('.faq-panel');
+  if (faqList && faqPanel) {
+    const questions = [...faqList.querySelectorAll('.faq-q')];
+    const showAnswer = (btn) => {
+      questions.forEach(q => q.classList.toggle('active', q === btn));
+      faqPanel.innerHTML =
+        '<div class="faq-panel-eyebrow">Question ' + btn.dataset.num + ' of ' + questions.length + '</div>' +
+        '<h3>' + btn.dataset.q + '</h3>' +
+        '<p>' + btn.dataset.a + '</p>';
+    };
+    questions.forEach(q => q.addEventListener('click', () => showAnswer(q)));
+    if (questions.length) showAnswer(questions[0]);
+  }
+
   /* ── 11. PROPERTY LISTINGS (listings.html) ────── */
   const grid = document.getElementById('listingsGrid');
   if (grid && Array.isArray(window.AOC_LISTINGS)) {

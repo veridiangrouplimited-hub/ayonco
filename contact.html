@@ -72,8 +72,9 @@
 
   /* Form column */
   .c-form-box {
-    background: var(--ivory); border-radius: var(--radius);
+    background: var(--ivory); border-radius: var(--radius-lg);
     padding: 52px 48px; border: 1.5px solid var(--bone-deep);
+    box-shadow: var(--shadow-panel);
   }
   .form-head {
     font-family: 'Fraunces', serif; font-size: 2rem;
@@ -291,27 +292,35 @@
     <div class="faq-section rv">
       <div class="eyebrow">Common Questions</div>
       <h2>Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>How long does a property valuation take?</summary>
-          <div class="faq-a">Most residential valuations are completed within 3–5 working days of inspection. Larger commercial, industrial or portfolio valuations depend on scope — we confirm a delivery date with you before work begins.</div>
-        </details>
-        <details class="faq-item">
-          <summary>What documents do I need for a valuation?</summary>
-          <div class="faq-a">Typically your title document (Certificate of Occupancy, deed of assignment or similar), a survey plan, and approved building plans where available. Don't worry if you are missing something — we will advise on alternatives during the initial conversation.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Do banks accept your valuation reports?</summary>
-          <div class="faq-a">Yes. We are a licensed firm of Estate Surveyors and Valuers and have acted as independent valuers to banks on mortgaged properties, as well as advisers to other financial and non-financial institutions.</div>
-        </details>
-        <details class="faq-item">
-          <summary>Can you manage my property while I live abroad?</summary>
-          <div class="faq-a">Absolutely — this is one of our most requested services. We handle tenant selection, rent collection and accounting, maintenance and lease renewals, with regular reports sent to you wherever you are. Our Ajuzi division also supports diaspora clients investing in property abroad.</div>
-        </details>
-        <details class="faq-item">
-          <summary>What does a feasibility study cost?</summary>
-          <div class="faq-a">Fees depend on the scale and complexity of the proposed development. Send us a brief description of the project and we will respond with a clear scope and fee proposal — no obligation.</div>
-        </details>
+      <div class="faq-layout">
+        <div class="faq-qlist">
+          <button type="button" class="faq-q" data-num="1"
+            data-q="How long does a property valuation take?"
+            data-a="Most residential valuations are completed within 3&ndash;5 working days of inspection. Larger commercial, industrial or portfolio valuations depend on scope &mdash; we confirm a delivery date with you before work begins.">
+            <span class="faq-qnum">01</span><span class="faq-qtext">How long does a property valuation take?</span>
+          </button>
+          <button type="button" class="faq-q" data-num="2"
+            data-q="What documents do I need for a valuation?"
+            data-a="Typically your title document (Certificate of Occupancy, deed of assignment or similar), a survey plan, and approved building plans where available. Don't worry if you are missing something &mdash; we will advise on alternatives during the initial conversation.">
+            <span class="faq-qnum">02</span><span class="faq-qtext">What documents do I need for a valuation?</span>
+          </button>
+          <button type="button" class="faq-q" data-num="3"
+            data-q="Do banks accept your valuation reports?"
+            data-a="Yes. We are a licensed firm of Estate Surveyors and Valuers and have acted as independent valuers to banks on mortgaged properties, as well as advisers to other financial and non-financial institutions.">
+            <span class="faq-qnum">03</span><span class="faq-qtext">Do banks accept your valuation reports?</span>
+          </button>
+          <button type="button" class="faq-q" data-num="4"
+            data-q="Can you manage my property while I live abroad?"
+            data-a="Absolutely &mdash; this is one of our most requested services. We handle tenant selection, rent collection and accounting, maintenance and lease renewals, with regular reports sent to you wherever you are. Our Ajuzi division also supports diaspora clients investing in property abroad.">
+            <span class="faq-qnum">04</span><span class="faq-qtext">Can you manage my property while I live abroad?</span>
+          </button>
+          <button type="button" class="faq-q" data-num="5"
+            data-q="What does a feasibility study cost?"
+            data-a="Fees depend on the scale and complexity of the proposed development. Send us a brief description of the project and we will respond with a clear scope and fee proposal &mdash; no obligation.">
+            <span class="faq-qnum">05</span><span class="faq-qtext">What does a feasibility study cost?</span>
+          </button>
+        </div>
+        <div class="faq-panel" aria-live="polite"></div>
       </div>
     </div>
   </div>
