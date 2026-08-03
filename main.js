@@ -50,16 +50,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ── 2b. MOBILE SERVICES ACCORDION ────────────── */
-  const mobSvcToggle = document.getElementById('mobSvcToggle');
-  const mobSvcList   = document.getElementById('mobSvcList');
-  if (mobSvcToggle && mobSvcList) {
-    mobSvcToggle.addEventListener('click', () => {
-      const open = mobSvcList.classList.toggle('open');
-      mobSvcToggle.classList.toggle('open', open);
-      mobSvcToggle.setAttribute('aria-expanded', open);
+  /* ── 2b. MOBILE ACCORDIONS (Services, Explore) ── */
+  document.querySelectorAll('.mob-svc-toggle').forEach(toggle => {
+    const list = document.getElementById(toggle.getAttribute('aria-controls'));
+    if (!list) return;
+    toggle.addEventListener('click', () => {
+      const open = list.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
     });
-  }
+  });
 
   /* ── 3. DESKTOP SERVICES DROPDOWN (touch + keyboard) ── */
   document.querySelectorAll('.nav-dropdown').forEach(drop => {
@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── 6. MARK ACTIVE PAGE LINK (multi-page) ───── */
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-link[data-page], .mob-link[data-page], .sidebar-nav a[data-page]').forEach(link => {
+  document.querySelectorAll('.nav-link[data-page], .mob-link[data-page], .mob-svc-list a[data-page], .sidebar-nav a[data-page]').forEach(link => {
     if (link.dataset.page === currentPage) {
       link.classList.add('active');
       const parentLi = link.closest('li');

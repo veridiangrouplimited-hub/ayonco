@@ -331,9 +331,15 @@
           <a href="service-agency.html">Real Estate Agency</a>
         </div></div>
       </div>
-      <a href="listings.html" class="nav-link" data-page="listings.html">Properties</a>
-      <a href="ajuzi.html"    class="nav-link" data-page="ajuzi.html">Ajuzi Consult</a>
-      <a href="insights.html" class="nav-link" data-page="insights.html">Insights</a>
+      <div class="nav-dropdown">
+        <a href="listings.html" class="nav-link nav-link--drop" data-page="listings.html">Explore
+          <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="nav-dropdown-menu"><div class="nav-dropdown-menu-panel">
+          <a href="listings.html">Property Listings</a>
+          <a href="ajuzi.html">Ajuzi Property Consult</a>
+          <a href="insights.html">Insights &amp; Guides</a>
+        </div></div>
+      </div>
       <a href="contact.html"  class="nav-link" data-page="contact.html">Contact</a>
     </div>
     <a href="contact.html" class="nav-cta">Enquire Now</a>
@@ -362,9 +368,15 @@
       <a href="service-feasibility.html">Feasibility &amp; Viability Studies</a>
       <a href="service-agency.html">Real Estate Agency</a>
     </div>
-    <a href="listings.html" class="mob-link" data-page="listings.html">Properties</a>
-    <a href="ajuzi.html"    class="mob-link" data-page="ajuzi.html">Ajuzi Consult</a>
-    <a href="insights.html" class="mob-link" data-page="insights.html">Insights</a>
+    <button class="mob-link mob-svc-toggle" id="mobExploreToggle" aria-expanded="false" aria-controls="mobExploreList">
+      Explore
+      <svg class="mob-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="mob-svc-list" id="mobExploreList">
+      <a href="listings.html" data-page="listings.html">Property Listings</a>
+      <a href="ajuzi.html" data-page="ajuzi.html">Ajuzi Property Consult</a>
+      <a href="insights.html" data-page="insights.html">Insights &amp; Guides</a>
+    </div>
     <a href="contact.html"  class="mob-link" data-page="contact.html">Contact</a>
   </nav>
   <div class="mob-foot">

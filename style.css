@@ -391,7 +391,7 @@ p  { line-height: 1.8; color: var(--ink-mid); }
   .detail-sidebar { position: static; }
   .foot-grid { grid-template-columns: 1fr 1fr; gap: 48px; }
 }
-@media (max-width: 1080px) {
+@media (max-width: 980px) {
   .nav-links, .nav-cta { display: none; }
   .hamburger { display: flex; }
 }
